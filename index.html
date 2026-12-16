@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduardo Miranda Imóveis</title>
+<meta name="claude:search" content="Site de uma página de um corretor de imóveis no interior de São Paulo, voltado a quem mora na capital e na região metropolitana. Mostra uma chácara em destaque, casas e sobrados novos, um loteamento em lançamento e uma apresentação do corretor com foto, cada um com galeria de fotos, preço e ficha técnica, categorias de imóveis, motivos para morar no interior e botões de contato por WhatsApp. Visual de cartaz ilustrado com colinas verdes, céu azul e sol amarelo. Também chamado de landing page imobiliária.">
+<meta name="description" content="Chácaras, casas em condomínio, terrenos e apartamentos em Tatuí e lançamentos em Boituva. Atendimento para quem vem de São Paulo e região. Eduardo Miranda, CRECI 205-085F.">
+<link rel="canonical" href="https://www.imoveiswebb.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Eduardo Miranda Imóveis · Tatuí e Boituva/SP">
+<meta property="og:description" content="Chácara, casas e sobrados novos em Tatuí e lotes em lançamento em Boituva. Atendimento para quem vem de São Paulo e região. CRECI 205-085F.">
+<meta property="og:image" content="https://www.imoveiswebb.com.br/fotos/chacara-mirandas-1.jpg">
+<meta property="og:url" content="https://www.imoveiswebb.com.br/">
+<meta name="theme-color" content="#1d5a3f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d5a3f'/%3E%3Cpath d='M12 34 32 16l20 18' stroke='%23f4b400' stroke-width='6' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M19 32v18h26V32' fill='%23fff'/%3E%3Crect x='28' y='38' width='8' height='12' fill='%231d5a3f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a14);--ink:light-dark(#14221b,#eef3ef);--mut:light-dark(#4d5e55,#a9bcb1);--green:#1d5a3f;--deep:light-dark(#1d5a3f,#123826);--sky:light-dark(#cfe7f5,#1a3446);--sun:#f4b400;--card:light-dark(#f3f7f4,#16251d);--line:light-dark(#dbe5df,#26382e);--wa:#1faa59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.2vw,44px);font-weight:800}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;background:var(--wa);color:#fff;font-weight:600;text-decoration:none;font-size:16px}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.lead{color:var(--mut);font-size:17px;max-width:62ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--wa)}
+.brand b{font:800 20px/1.1 Outfit,sans-serif;display:block}
+.brand span span{display:block}
+.brand span{font-size:13px;color:var(--mut)}
+nav{display:flex;gap:18px;font-weight:500}
+nav a{text-decoration:none;font-size:15px}
+nav a:hover{color:var(--green)}
+header .btn{min-height:44px;padding:8px 18px;font-size:15px}
+@media(max-width:1060px){nav{display:none}}
+@media(max-width:420px){header .btn .t{display:none}header .btn{padding:10px 12px}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#sobre"><img src="fotos/eduardo-rosto.jpg" alt="" width="44" height="44"><span><b>Eduardo Miranda</b><span>Corretor de imóveis · CRECI 205-085F</span></span></a>
+    <nav>
+      <a href="#destaque">Chácara em destaque</a>
+      <a href="#sobrados">Sobrados</a>
+      <a href="#santarita">Santa Rita</a>
+      <a href="#boituva">Boituva</a>
+      <a href="#sobre">Quem sou</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn wa" data-msg="Olá Eduardo! Vi seu site e quero saber mais sobre os imóveis." href="https://wa.me/5515991974149"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg><span class="t">Falar no WhatsApp</span></a>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--sky);padding:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;padding:clamp(36px,6vw,80px) max(5vw,16px) 0;max-width:1340px}
+.hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:800;color:var(--ink)}
+.hero p{font-size:18px;margin:18px 0 26px;max-width:46ch;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.tags li{background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.hero .art{align-self:end;position:relative;display:block;margin-bottom:28px;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(20,34,27,.25);text-decoration:none}
+.hero .art img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.tagp{position:absolute;left:14px;bottom:14px;right:14px;max-width:max-content;background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 16px;font-size:15px;font-weight:600;display:flex;flex-direction:column}
+.tagp b{color:var(--wa);font-size:13px}
+.ground{height:28px;background:var(--deep)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="topo">
+  <div class="wrap">
+    <div>
+      <h1>Troque o trânsito da capital por uma casa com quintal no interior</h1>
+      <p>Chácaras, casas, terrenos e apartamentos em Tatuí e lançamentos em Boituva, pela Castello Branco. Atendo quem vem de São Paulo e da região metropolitana, do primeiro contato à escritura.</p>
+      <ul class="tags"><li>Tatuí</li><li>Boituva</li><li>Acesso pela Castello Branco</li></ul>
+      <a class="btn wa" data-msg="Olá Eduardo! Moro na capital/região e quero conhecer imóveis no interior." href="https://wa.me/5515991974149"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>Quero ver as opções</a>
+    </div>
+    <a class="art" href="#destaque" aria-label="Ver a chácara em destaque no Bairro dos Mirandas">
+      <img src="fotos/chacara-mirandas-1.jpg" alt="Chácara térrea com telhado de barro, gramado e árvore frutífera no Bairro dos Mirandas, Tatuí" width="1280" height="720">
+      <span class="tagp"><b>Em destaque</b>Chácara no Bairro dos Mirandas · R$ 650 mil · 19 min do centro</span>
+    </a>
+  </div>
+  <div class="ground"></div>
+</section>
+
+<style>
+#destaque{background:var(--card)}
+.ft{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;margin-top:28px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:20px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;margin:0;scroll-snap-align:start;aspect-ratio:4/3;background:#0e1a14;border-radius:20px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal img.tall{object-fit:contain}
+.galc{display:flex;align-items:center;gap:10px;margin-top:12px}
+.galc button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.galc button:focus-visible{outline:3px solid var(--sun)}
+.galc span{font-size:14px;color:var(--mut);margin-left:6px}
+.thumbs{display:flex;gap:8px;margin-left:auto;overflow-x:auto;scrollbar-width:thin;padding:2px}
+.thumbs button{flex:none}
+.thumbs button{width:64px;height:44px;border-radius:8px;overflow:hidden;padding:0;border:2px solid transparent;background:none;cursor:pointer}
+.thumbs button[aria-current=true]{border-color:var(--wa)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.info .loc{font-weight:600;color:var(--wa)}
+.info h3{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin:6px 0 14px}
+.price{font:800 clamp(34px,4.4vw,46px)/1 Outfit,sans-serif;margin:6px 0 4px}
+.cond{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.cond span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+.cond span.y{background:var(--sun);border-color:var(--sun);color:#1a1a1a}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.nums div{background:var(--bg);border-radius:14px;padding:14px;border:1px solid var(--line)}
+.nums b{display:block;font:800 26px/1.1 Outfit,sans-serif}
+.nums span{font-size:13px;color:var(--mut)}
+.feat{list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;font-size:15px}
+.feat li{padding-left:22px;position:relative}
+.feat li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--wa)}
+.info .btn{width:100%;justify-content:center;min-height:54px;font-size:17px}
+.info .sm{font-size:13px;color:var(--mut);margin-top:10px}
+@media(max-width:900px){.ft{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px){.thumbs{display:none}}
+@media(max-width:420px){.thumbs{display:none}.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="destaque">
+  <div class="wrap">
+    <h2>Chácara no Bairro dos Mirandas</h2>
+    <p class="lead">A 19 minutos do centro de Tatuí e cerca de 2 horas da capital, com asfalto na porta, em local fechado com portão só para os moradores (sem taxa de condomínio). Casa térrea com telhado de madeira aparente, sala e cozinha integradas, terreno todo murado e espaço de sobra para fazer uma piscina.</p>
+    <div class="ft">
+      <div>
+        <div class="gal mg" tabindex="0" aria-label="Fotos da chácara">
+          <figure><img src="fotos/chacara-mirandas-1.jpg" alt="Casa térrea com telhado de barro, gramado e árvore frutífera" width="1280" height="720"></figure>
+          <figure><img src="fotos/chacara-cozinha.jpg" alt="Cozinha com ilha em granito integrada à sala, telhado de madeira aparente" width="1280" height="720" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-mirandas-2.jpg" alt="Vista da cozinha para a sala integrada" width="1280" height="720" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/chacara-mirandas-3.jpg" alt="Sala integrada com madeira aparente e cortinas do chão ao teto" width="720" height="1280" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-suite.jpg" alt="Suíte com acesso ao closet" width="1280" height="720" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-suite-banheiro.jpg" alt="Banheiro da suíte com box de vidro e nicho" width="1280" height="720" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-dormitorio.jpg" alt="Dormitório com janela para o jardim" width="1280" height="720" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/chacara-banheiro.jpg" alt="Banheiro social com box de vidro" width="720" height="1280" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/chacara-escritorio.jpg" alt="Escritório" width="720" height="1280" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-quintal.jpg" alt="Quintal amplo com gramado, árvore e varanda junto à casa" width="1280" height="720" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-quintal-vista.jpg" alt="Gramado com varal de luzes e vista para o verde" width="1280" height="720" loading="lazy"></figure>
+          <figure><img src="fotos/chacara-lateral.jpg" alt="Lateral da casa com gramado e árvores frutíferas" width="1280" height="720" loading="lazy"></figure>
+        </div>
+        <div class="galc">
+          <button type="button" class="prev" aria-label="Foto anterior">‹</button>
+          <button type="button" class="next" aria-label="Próxima foto">›</button>
+          <span class="cnt"></span>
+          <div class="thumbs"></div>
+        </div>
+      </div>
+      <div class="info">
+        <span class="loc">Bairro dos Mirandas · Tatuí/SP</span>
+        <h3>Chácara com suíte, escritório e terreno murado</h3>
+        <div class="price">R$ 650.000</div>
+        <div class="cond"><span class="y">Analisa troca</span><span>Não aceita financiamento</span></div>
+        <div class="nums">
+          <div><b>650 m²</b><span>terreno (aprox.)</span></div>
+          <div><b>130 m²</b><span>construídos</span></div>
+          <div><b>3</b><span>dormitórios</span></div>
+          <div><b>19 min</b><span>do centro de Tatuí</span></div>
+          <div><b>~2 h</b><span>da capital</span></div>
+          <div><b>Asfalto</b><span>na porta</span></div>
+        </div>
+        <ul class="feat">
+          <li>Suíte com closet</li>
+          <li>2 dormitórios</li>
+          <li>Banheiro social</li>
+          <li>Lavabo</li>
+          <li>Sala e cozinha integradas</li>
+          <li>Escritório</li>
+          <li>Lavanderia</li>
+          <li>Toda murada</li>
+          <li>Local fechado com portão para moradores</li>
+          <li>Sem taxa de condomínio</li>
+          <li>Poço artesiano</li>
+          <li>Espaço para piscina</li>
+        </ul>
+        <a class="btn wa" data-msg="Olá Eduardo! Vi no site a chácara no Bairro dos Mirandas (R$ 650 mil) e quero saber mais / agendar uma visita." href="https://wa.me/5515991974149">Quero agendar uma visita</a>
+        <p class="sm">Peça mais fotos e vídeos pelo WhatsApp (15) 99197-4149.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#sobrados{background:var(--bg)}
+#sobrados .info .loc{color:var(--wa)}
+.fin{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 18px}
+.fin b{display:block;font:700 19px/1.2 Outfit,sans-serif;margin-bottom:4px}
+.fin p{margin:0;font-size:15px;color:var(--mut)}
+.price.sm2{font-size:clamp(26px,3vw,32px)}
+</style>
+<section class="band" id="sobrados">
+  <div class="wrap">
+    <h2>Sobrados novos em Tatuí</h2>
+    <p class="lead">Últimas unidades no Bairro São Conrado: sobrado novo, pronto para morar, com quintal grande para crescer junto com a família. R$ 225 mil, aceita financiamento bancário.</p>
+    <div class="ft">
+      <div>
+        <div class="gal mg" tabindex="0" aria-label="Fotos dos sobrados">
+          <figure><img src="fotos/sobrado-fachada.jpg" alt="Fachada dos sobrados novos com portão e garagem" width="1600" height="900" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/sobrado-sala.jpg" alt="Sala com escada de madeira para o andar de cima" width="900" height="1600" loading="lazy"></figure>
+          <figure><img src="fotos/sobrado-cozinha.jpg" alt="Cozinha com pia e porta para a lavanderia" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/sobrado-dormitorio-1.jpg" alt="Dormitório com piso que imita madeira" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/sobrado-dormitorio-2.jpg" alt="Segundo dormitório" width="1600" height="900" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/sobrado-banheiro.jpg" alt="Banheiro com revestimento marmorizado e cuba de vidro" width="900" height="1600" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/sobrado-banheiro-2.jpg" alt="Segundo banheiro" width="900" height="1600" loading="lazy"></figure>
+          <figure><img class="tall" src="fotos/sobrado-quintal.jpg" alt="Quintal grande e murado, com espaço para ampliação" width="900" height="1600" loading="lazy"></figure>
+        </div>
+        <div class="galc">
+          <button type="button" class="prev" aria-label="Foto anterior">‹</button>
+          <button type="button" class="next" aria-label="Próxima foto">›</button>
+          <span class="cnt"></span>
+          <div class="thumbs"></div>
+        </div>
+      </div>
+      <div class="info">
+        <span class="loc">Bairro São Conrado · Tatuí/SP</span>
+        <h3>Sobrado com 2 dormitórios, garagem e quintal amplo</h3>
+        <div class="price">R$ 225.000</div>
+        <div class="cond"><span class="y">Últimas unidades</span><span class="y">Aceita financiamento bancário</span><span>Novo</span></div>
+        <div class="nums">
+          <div><b>61,35 m²</b><span>construídos</span></div>
+          <div><b>2</b><span>dormitórios</span></div>
+          <div><b>2</b><span>banheiros</span></div>
+        </div>
+        <ul class="feat">
+          <li>Sala</li>
+          <li>Cozinha</li>
+          <li>Lavanderia coberta</li>
+          <li>Garagem</li>
+          <li>Quintal grande e murado</li>
+          <li>Espaço para ampliação</li>
+          <li>Bairro São Conrado, Tatuí</li>
+        </ul>
+        <div class="fin"><b>Simulação de financiamento grátis</b><p>Me chame no WhatsApp que eu faço a simulação e te mostro a entrada e as parcelas.</p></div>
+        <a class="btn wa" data-msg="Olá Eduardo! Vi no site os sobrados novos no Bairro São Conrado, em Tatuí (R$ 225 mil), e quero uma simulação de financiamento." href="https://wa.me/5515991974149">Quero minha simulação</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#santarita{background:var(--card)}
+#santarita .nums div,#santarita .cond span{background:var(--bg)}
+</style>
+<section class="band" id="santarita">
+  <div class="wrap">
+    <h2>Casas novas no Jardim Santa Rita</h2>
+    <p class="lead">Duas casas térreas novas à venda, R$ 220 mil cada. Prontas para morar, cada uma com 54 m² em terreno de 125 m², garagem e quintal. Aceita financiamento e facilitamos a sua entrada: a oportunidade para sair do aluguel.</p>
+    <div class="ft">
+      <div>
+        <div class="gal mg" tabindex="0" aria-label="Fotos da casa no Jardim Santa Rita">
+          <figure><img src="fotos/santarita-fachada.jpg" alt="Fachada da casa com portão e muro, ao lado de outra casa nova" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-sala-cozinha.jpg" alt="Sala e cozinha com revestimento marmorizado e janelas amplas" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-sala.jpg" alt="Sala integrada com porta para o quintal" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-dormitorio-1.jpg" alt="Dormitório com piso cerâmico e janela" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-dormitorio-2.jpg" alt="Segundo dormitório" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-quintal.jpg" alt="Quintal cimentado e murado nos fundos" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-lateral.jpg" alt="Corredor lateral da casa" width="1600" height="900" loading="lazy"></figure>
+          <figure><img src="fotos/santarita-fachada-2.jpg" alt="Vista da frente com garagem" width="1600" height="900" loading="lazy"></figure>
+        </div>
+        <div class="galc">
+          <button type="button" class="prev" aria-label="Foto anterior">‹</button>
+          <button type="button" class="next" aria-label="Próxima foto">›</button>
+          <span class="cnt"></span>
+          <div class="thumbs"></div>
+        </div>
+      </div>
+      <div class="info">
+        <span class="loc">Jardim Santa Rita · Tatuí/SP</span>
+        <h3>Casa térrea com 2 dormitórios, garagem e quintal</h3>
+        <div class="price">R$ 220.000 <span style="font:500 16px Inter,sans-serif;color:var(--mut)">cada</span></div>
+        <div class="cond"><span class="y">2 unidades disponíveis</span><span class="y">Aceita financiamento</span><span class="y">Facilitamos sua entrada</span><span>Nova</span></div>
+        <div class="nums">
+          <div><b>54 m²</b><span>construídos</span></div>
+          <div><b>125 m²</b><span>de terreno</span></div>
+          <div><b>2</b><span>dormitórios</span></div>
+        </div>
+        <ul class="feat">
+          <li>Térrea, sem escadas</li>
+          <li>Banheiro</li>
+          <li>Sala</li>
+          <li>Cozinha</li>
+          <li>Lavanderia coberta</li>
+          <li>Quintal</li>
+          <li>Garagem</li>
+          <li>Boa localização</li>
+        </ul>
+        <div class="fin"><b>Simulação grátis</b><p>Me chame no WhatsApp e descubra como sair do aluguel: faço a simulação e te mostro a entrada e as parcelas.</p></div>
+        <a class="btn wa" data-msg="Olá Eduardo! Vi no site as casas novas no Jardim Santa Rita, em Tatuí (R$ 220 mil cada), e quero uma simulação." href="https://wa.me/5515991974149">Quero minha simulação</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#boituva{background:var(--deep);color:#fff}
+#boituva .lead{color:#d7eadf}
+#boituva .gal figure{position:relative;aspect-ratio:16/10}
+#boituva figcaption{position:absolute;left:12px;bottom:12px;background:rgba(14,26,20,.78);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px}
+#boituva .galc button{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+#boituva .galc span{color:#d7eadf}
+#boituva .info .loc{color:var(--sun)}
+#boituva .nums div,#boituva .cond span{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+#boituva .nums span{color:#d7eadf}
+#boituva .cond span.y{background:var(--sun);color:#1a1a1a;border-color:var(--sun)}
+#boituva .feat li::before{background:var(--sun)}
+#boituva .sm{color:#d7eadf}
+</style>
+<section class="band" id="boituva">
+  <div class="wrap">
+    <h2>Lançamento em Boituva: Parque Arvoredo</h2>
+    <p class="lead">Um novo bairro parque em Boituva, perto da Rua Zélia de Lima Rosa, eixo de comércio e serviços da cidade, e com acesso fácil pela Castello Branco. Lotes a partir de R$ 157.700, com entrada de 10% e parcelas a partir de R$ 1.490,54 em 180 meses, direto com a loteadora. Para construir a casa dos sonhos ou investir.</p>
+    <div class="ft">
+      <div>
+        <div class="gal mg" tabindex="0" aria-label="Imagens do loteamento">
+          <figure><img src="fotos/arvoredo-ilustracao.jpg" alt="Vista aérea do loteamento com ruas arborizadas e lotes, ao lado de bairros de Boituva" width="1181" height="664" loading="lazy"><figcaption>Imagem ilustrativa</figcaption></figure>
+          <figure><img src="fotos/arvoredo-obras.jpg" alt="Foto aérea das obras do loteamento com ruas abertas e lotes demarcados" width="1600" height="1032" loading="lazy"><figcaption>Obras em andamento · outubro de 2026</figcaption></figure>
+        </div>
+        <div class="galc">
+          <button type="button" class="prev" aria-label="Imagem anterior">‹</button>
+          <button type="button" class="next" aria-label="Próxima imagem">›</button>
+          <span class="cnt"></span>
+          <div class="thumbs"></div>
+        </div>
+      </div>
+      <div class="info">
+        <span class="loc">Boituva/SP · Lançamento</span>
+        <h3>Lotes a partir de 200 m² em bairro parque</h3>
+        <span class="sm">Lotes a partir de</span>
+        <div class="price">R$ 157.700</div>
+        <span class="sm">ou parcelas a partir de <b style="color:#fff;font-size:18px">R$ 1.490,54</b> em 180 meses, corrigidas pelo IPCA, o índice oficial de inflação do país</span>
+        <div class="cond"><span class="y">Entrada de apenas 10%</span><span class="y">Financiamento direto com a loteadora</span><span>Lançamento</span></div>
+        <div class="nums">
+          <div><b>200 m²</b><span>lotes a partir de</span></div>
+          <div><b>15 min</b><span>bairro de 15 minutos</span></div>
+          <div><b>Castello</b><span>acesso pela rodovia</span></div>
+        </div>
+        <ul class="feat">
+          <li>Perto da Rua Zélia de Lima Rosa</li>
+          <li>Comércio e serviços por perto</li>
+          <li>Tranquilidade para a família</li>
+          <li>Para morar ou investir</li>
+        </ul>
+        <a class="btn wa" data-msg="Olá Eduardo! Vi no site o lançamento Parque Arvoredo em Boituva (lotes a partir de R$ 157.700, entrada de 10% e parcelas a partir de R$ 1.490,54) e quero uma simulação." href="https://wa.me/5515991974149">Quero simular meu lote</a>
+        <p class="sm">Agende uma visita ao loteamento pelo WhatsApp (15) 99197-4149.</p>
+        <p class="sm" style="font-size:13px;opacity:.85">Valores e condições sujeitos a alteração sem aviso prévio. Parcelas corrigidas pelo IPCA, conforme contrato da loteadora.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#imoveis{background:var(--card)}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:32px}
+.cat{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:18px;background:var(--bg);border:1px solid var(--line);text-decoration:none;transition:transform .15s}
+.cat:hover{transform:translateY(-3px);border-color:var(--green)}
+.cat svg{width:56px;height:56px}
+.cat h3{font-size:22px;font-weight:700}
+.cat p{margin:0;color:var(--mut);font-size:15px}
+.cat .loc{font-size:13px;font-weight:600;color:var(--green)}
+:root[data-theme=dark] .cat .loc{color:#7fd19e}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .cat .loc{color:#7fd19e}}
+.cat .go{margin-top:auto;font-weight:600;font-size:15px}
+.cat.new{background:var(--deep);color:#fff;border-color:var(--deep)}
+.cat.new p{color:#d7eadf}.cat.new .loc{color:var(--sun)!important}
+</style>
+<section class="band" id="imoveis">
+  <div class="wrap">
+    <h2>O que eu tenho para você</h2>
+    <p class="lead">Escolha o tipo de imóvel e me chame no WhatsApp. Envio fotos, vídeos e valores atualizados na hora.</p>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<style>
+#sobre{background:var(--bg)}
+#sobre .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+#sobre figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(20,34,27,.18);aspect-ratio:1/1}
+#sobre figure img{width:100%;height:100%;object-fit:cover}
+#sobre .who{font-weight:600;color:var(--wa)}
+#sobre h2{margin:6px 0 16px}
+#sobre blockquote{margin:22px 0;padding:0;font:800 clamp(24px,3vw,32px)/1.15 Outfit,sans-serif;color:var(--ink)}
+#sobre blockquote::before{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--sun);margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 26px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.facts b{display:block;font:800 24px/1.1 Outfit,sans-serif}
+.facts span{font-size:13px;color:var(--mut)}
+@media(max-width:820px){#sobre .wrap{grid-template-columns:minmax(0,1fr)}#sobre figure{max-width:460px}}
+</style>
+<section class="band" id="sobre">
+  <div class="wrap">
+    <figure><img src="fotos/eduardo.jpg" alt="Eduardo Miranda sorrindo no estande de vendas de um loteamento" width="828" height="839" loading="lazy"></figure>
+    <div>
+      <span class="who">Quem vai te atender</span>
+      <h2>Eduardo Miranda</h2>
+      <p class="lead">Corretor de imóveis, CRECI 205-085F, e engenheiro civil. Sou de Tatuí e conheço a cidade e a região de perto. No meu atendimento prezo pela transparência e pela honestidade, do primeiro contato até a entrega das chaves.</p>
+      <p class="lead">Como engenheiro, olho a construção, o terreno e a documentação com cuidado técnico antes de você fechar negócio, para você comprar com segurança mesmo morando longe.</p>
+      <div class="facts">
+        <div><b>2020</b><span>corretor de imóveis desde</span></div>
+        <div><b>2019</b><span>engenheiro civil desde</span></div>
+        <div><b>Tatuí</b><span>minha cidade</span></div>
+      </div>
+      <blockquote>Eu tenho as chaves do seu sonho.</blockquote>
+      <a class="btn wa" data-msg="Olá Eduardo! Vi seu site e quero conversar sobre um imóvel no interior." href="https://wa.me/5515991974149">Falar com o Eduardo</a>
+    </div>
+  </div>
+</section>
+
+<style>
+#porque{background:var(--deep);color:#fff}
+#porque .lead{color:#d7eadf}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;margin-top:36px}
+.why div{border-top:3px solid var(--sun);padding-top:16px}
+.why h3{font-size:21px;font-weight:700;margin-bottom:8px}
+.why p{margin:0;color:#d7eadf;font-size:15px}
+.from{margin-top:48px}
+.from h3{font-size:20px;font-weight:700;margin-bottom:14px}
+.from ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.from li{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px}
+</style>
+<section class="band" id="porque">
+  <div class="wrap">
+    <h2>Por que sair da capital para o interior</h2>
+    <p class="lead">Mais espaço pelo mesmo dinheiro, mais tranquilidade e São Paulo ainda ao alcance pela Castello Branco.</p>
+    <div class="why">
+      <div><h3>Mais espaço</h3><p>Terreno maior, quintal, área gourmet e piscina por valores que na capital comprariam um apartamento pequeno.</p></div>
+      <div><h3>Qualidade de vida</h3><p>Menos trânsito, menos barulho e condomínios fechados com segurança para a família e para as crianças brincarem na rua.</p></div>
+      <div><h3>Perto de São Paulo</h3><p>Tatuí e Boituva ficam junto à Castello Branco. Dá para morar no interior e ir à capital quando precisar.</p></div>
+      <div><h3>Análise de engenheiro</h3><p>Além de corretor, sou engenheiro civil: avalio construção, terreno e documentação antes de você fechar negócio.</p></div>
+    </div>
+    <div class="from">
+      <h3>Atendo clientes de</h3>
+      <ul><li>São Paulo</li><li>Barueri</li><li>Osasco</li><li>Jandira</li><li>Carapicuíba</li><li>Guarulhos</li><li>São Caetano do Sul</li><li>Santo André</li><li>São Bernardo do Campo</li><li>Diadema</li><li>Mauá</li><li>Grande São Paulo</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+#como{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:32px;counter-reset:s}
+.steps div{background:var(--card);border-radius:18px;padding:24px;border:1px solid var(--line)}
+.steps b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sun);color:#1a1a1a;font:800 18px Outfit,sans-serif;margin-bottom:12px}
+.steps h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.steps p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section class="band" id="como">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div><b>1</b><h3>Me conte o que procura</h3><p>Pelo WhatsApp: tipo de imóvel, cidade, faixa de valor e se é para morar, passar o fim de semana ou investir.</p></div>
+      <div><b>2</b><h3>Receba as opções</h3><p>Envio fotos, vídeos e localização dos imóveis que combinam com você, sem você sair de casa.</p></div>
+      <div><b>3</b><h3>Visite em um só dia</h3><p>Organizo as visitas para você conhecer vários imóveis na mesma viagem.</p></div>
+      <div><b>4</b><h3>Feche com segurança</h3><p>Acompanho a documentação, o financiamento e a escritura até a entrega das chaves.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contato{background:var(--sun);color:#1a1a1a}
+#contato .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+#contato p{font-size:18px;margin:14px 0 0}
+.box{background:#fff;color:#14221b;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.box .num{font:800 26px/1.2 Outfit,sans-serif}
+.box .btn{justify-content:center}
+@media(max-width:760px){#contato .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Vamos encontrar o seu imóvel no interior?</h2>
+      <p>Me chame no WhatsApp e conte o que você procura. Respondo pessoalmente.</p>
+    </div>
+    <div class="box">
+      <b>Eduardo Miranda</b>
+      <span>Corretor de imóveis · CRECI 205-085F</span>
+      <span class="num">(15) 99197-4149</span>
+      <a class="btn wa" data-msg="Olá Eduardo! Vi seu site e quero saber mais sobre os imóveis." href="https://wa.me/5515991974149">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#0e1a14;color:#c9d6ce;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer a{color:#fff}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.float svg{width:32px;height:32px;fill:#fff}
+</style>
+<footer class="band" style="padding-block:32px">
+  <div class="wrap">
+    <span>© <span id="ano"></span> Eduardo Miranda · CRECI 205-085F · Tatuí e Boituva/SP</span>
+    <span><a href="https://www.youtube.com/@eduardomiranda1661">YouTube</a> · <a class="wa" data-msg="Olá Eduardo! Vi seu site." href="https://wa.me/5515991974149">WhatsApp (15) 99197-4149</a></span>
+  </div>
+</footer>
+<a class="float wa" aria-label="Falar no WhatsApp" data-msg="Olá Eduardo! Vi seu site e quero saber mais sobre os imóveis." href="https://wa.me/5515991974149"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const WA = '5515991974149';
+const wa = m => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(m);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const ico = {
+  chacara:'<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#cfe7f5"/><path d="M6 40c8-6 18-7 26-4s14 1 18-2v22H6z" fill="#4f9a66"/><path d="M18 30l10-8 10 8v10H18z" fill="#f6f1e8"/><path d="M15 31l13-11 13 11" stroke="#b5553a" stroke-width="3.5" fill="none"/><rect x="25" y="33" width="6" height="7" fill="#6b4226"/><circle cx="44" cy="24" r="5" fill="#2f7a4a"/><rect x="43" y="28" width="2" height="8" fill="#5a3a22"/></svg>',
+  cond:'<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#cfe7f5"/><rect x="0" y="40" width="56" height="16" fill="#4f9a66"/><path d="M8 40V28l8-6 8 6v12zM32 40V28l8-6 8 6v12z" fill="#f6f1e8"/><path d="M6 29l10-8 10 8M30 29l10-8 10 8" stroke="#b5553a" stroke-width="3" fill="none"/><rect x="2" y="36" width="52" height="4" fill="#d9d2c2"/></svg>',
+  casa:'<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#cfe7f5"/><rect x="0" y="40" width="56" height="16" fill="#4f9a66"/><path d="M14 40V27l14-10 14 10v13z" fill="#f6f1e8"/><path d="M11 28l17-13 17 13" stroke="#b5553a" stroke-width="3.5" fill="none"/><rect x="24" y="31" width="8" height="9" fill="#6b4226"/><rect x="16" y="30" width="6" height="5" fill="#2a4a5c"/><rect x="34" y="30" width="6" height="5" fill="#2a4a5c"/></svg>',
+  terreno:'<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#cfe7f5"/><path d="M0 34h56v22H0z" fill="#4f9a66"/><path d="M10 46l8-10h22l8 10z" fill="#8bc49a" stroke="#f6f1e8" stroke-width="2" stroke-dasharray="3 2"/><rect x="13" y="38" width="2" height="9" fill="#f4b400"/><rect x="41" y="38" width="2" height="9" fill="#f4b400"/></svg>',
+  apto:'<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#cfe7f5"/><rect x="0" y="44" width="56" height="12" fill="#4f9a66"/><rect x="18" y="12" width="20" height="32" fill="#f6f1e8"/><rect x="18" y="12" width="20" height="4" fill="#b5553a"/><g fill="#2a4a5c"><rect x="21" y="19" width="5" height="4"/><rect x="30" y="19" width="5" height="4"/><rect x="21" y="27" width="5" height="4"/><rect x="30" y="27" width="5" height="4"/><rect x="21" y="35" width="5" height="4"/><rect x="30" y="35" width="5" height="4"/></g></svg>',
+  lanc:'<svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#2f7a4a"/><path d="M0 38h56v18H0z" fill="#1d5a3f"/><path d="M8 48l6-8h28l6 8z" fill="#8bc49a"/><path d="M26 12v20" stroke="#f4b400" stroke-width="3"/><path d="M26 12l12 5-12 5z" fill="#f4b400"/></svg>'
+};
+
+const cats = [
+  {k:'chacara', t:'Chácaras', l:'Tatuí', d:'Espaço, verde e lazer para a família ou para o fim de semana.'},
+  {k:'cond', t:'Casas em condomínio', l:'Tatuí', d:'Segurança, área de lazer e tranquilidade para as crianças.'},
+  {k:'casa', t:'Casas fora de condomínio', l:'Tatuí', d:'Casas em bairros residenciais, sem taxa de condomínio.'},
+  {k:'terreno', t:'Terrenos em condomínio', l:'Tatuí', d:'Para construir a casa do seu jeito, em condomínio fechado.'},
+  {k:'apto', t:'Apartamentos', l:'Tatuí', d:'Praticidade perto de comércio, escolas e serviços.'},
+  {k:'lanc', t:'Terrenos em lançamento', l:'Boituva', d:'Parque Arvoredo: lotes a partir de 200 m² em bairro parque.', n:1, a:'#boituva'}
+];
+document.getElementById('cats').innerHTML = cats.map(c =>
+  `<a class="cat${c.n?' new':''}" href="${c.a || wa('Olá Eduardo! Tenho interesse em ' + c.t.toLowerCase() + ' em ' + c.l + '.')}">${ico[c.k]}<span class="loc">${esc(c.l)}${c.n?' · Lançamento':''}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="go">Ver opções →</span></a>`
+).join('');
+
+for (const gal of document.querySelectorAll('.gal.mg')) {
+  const box = gal.parentElement, figs = [...gal.children], cnt = box.querySelector('.cnt'), th = box.querySelector('.thumbs');
+  th.innerHTML = figs.map((f,i)=>`<button type="button" aria-label="Foto ${i+1}"><img src="${f.querySelector('img').getAttribute('src')}" alt="" loading="lazy"></button>`).join('');
+  const tb = [...th.children];
+  let cur = 0;
+  const mark = () => { cnt.textContent = (cur+1) + ' de ' + figs.length; tb.forEach((b,i)=>b.setAttribute('aria-current', i===cur)); };
+  const go = i => { cur = (i + figs.length) % figs.length; gal.scrollTo({left: figs[cur].offsetLeft - gal.offsetLeft, behavior:'smooth'}); mark(); };
+  box.querySelector('.prev').addEventListener('click', ()=>go(cur-1));
+  box.querySelector('.next').addEventListener('click', ()=>go(cur+1));
+  tb.forEach((b,i)=>b.addEventListener('click', ()=>go(i)));
+  gal.addEventListener('keydown', e => { if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)} });
+  gal.addEventListener('scroll', () => { const i = Math.round(gal.scrollLeft / gal.clientWidth); if(i!==cur){cur=i;mark();} }, {passive:true});
+  mark();
+}
+
+for (const a of document.querySelectorAll('a.wa[data-msg]')) a.href = wa(a.dataset.msg);
+document.getElementById('ano').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
